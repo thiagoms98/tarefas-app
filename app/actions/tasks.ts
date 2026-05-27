@@ -99,7 +99,7 @@ export async function updateTask(
 
 export async function deleteTask(
   taskId: string,
-  prevState: TaskState,
+  prevState: { message?: string } | undefined,
   _formData: FormData
 ) {
   const user = await requireUser();

@@ -1,10 +1,10 @@
 "use client";
 
 import { useActionState, useEffect } from "react";
-import { deleteTask, TaskState } from "@/app/actions/tasks";
+import { deleteTask } from "@/app/actions/tasks";
 import toast from "react-hot-toast";
 
-const initialState: TaskState = undefined;
+const initialState: { message?: string } | undefined = undefined;
 
 type DeleteTaskButtonProps = {
   taskId: string;
